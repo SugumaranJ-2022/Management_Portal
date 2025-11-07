@@ -1,0 +1,371 @@
+1.Let's see the palindrome program in java. In this java program, we will get a number variable and check whether number is palindrome or not.
+
+
+class PalindromeExample{  
+ public static void main(String args[]){  
+  int r,sum=0,temp;    
+  int n=454;//It is the number variable to be checked for palindrome  
+  
+  temp=n;    
+  while(n>0){    
+   r=n%10;  //getting remainder  
+   sum=(sum*10)+r;    
+   n=n/10;    
+  }    
+  if(temp==sum)    
+   System.out.println("palindrome number ");    
+  else    
+   System.out.println("not palindrome");    
+}  
+}  
+===========================================================
+2.Let's see the fibonacci series program in java without using recursion.
+
+class FibonacciExample1{  
+public static void main(String args[])  
+{    
+ int n1=0,n2=1,n3,i,count=10;    
+ System.out.print(n1+" "+n2);//printing 0 and 1    
+    
+ for(i=2;i<count;++i)//loop starts from 2 because 0 and 1 are already printed    
+ {    
+  n3=n1+n2;    
+  System.out.print(" "+n3);    
+  n1=n2;    
+  n2=n3;    
+ }    
+  
+}}  
+==================================================================
+3.Let's see the prime number program in java. In this java program, we will take a number variable and check whether the number is prime or not.
+
+public class PrimeExample{    
+ public static void main(String args[]){    
+  int i,m=0,flag=0;      
+  int n=3;//it is the number to be checked    
+  m=n/2;      
+  if(n==0||n==1){  
+   System.out.println(n+" is not prime number");      
+  }else{  
+   for(i=2;i<=m;i++){      
+    if(n%i==0){      
+     System.out.println(n+" is not prime number");      
+     flag=1;      
+     break;      
+    }      
+   }      
+   if(flag==0)  { System.out.println(n+" is prime number"); }  
+  }//end of else  
+}    
+}   
+================================================================
+4.Let's see the factorial Program using loop in java.
+
+class FactorialExample{  
+ public static void main(String args[]){  
+  int i,fact=1;  
+  int number=5;//It is the number to calculate factorial    
+  for(i=1;i<=number;i++){    
+      fact=fact*i;    
+  }    
+  System.out.println("Factorial of "+number+" is: "+fact);    
+ }  
+}  
+
+===============================================================
+
+5.Let's create the logic for the pattern, give above. In the following code snippet, we are starting row and column value from 0. We can also start it from 1, it's your choice.
+
+
+public class RightTrianglePattern   
+{   
+public static void main(String args[])   
+{   
+//i for rows and j for columns      
+//row denotes the number of rows you want to print  
+int i, j, row=6;   
+//outer loop for rows  
+for(i=0; i<row; i++)   
+{   
+//inner loop for columns  
+for(j=0; j<=i; j++)   
+{   
+//prints stars   
+System.out.print("* ");   
+}   
+//throws the cursor in a new line after printing each line  
+System.out.println();   
+}   
+}   
+}  
+
+==============================================================
+6.Let's find the ASCII value of a character through a Java program.
+
+public class PrintAsciiValueExample1   
+{  
+public static void main(String[] args)   
+{  
+// character whose ASCII value to be found  
+char ch1 = 'a';  
+char ch2 = 'b';  
+// variable that stores the integer value of the character  
+int asciivalue1 = ch1;  
+int asciivalue2 = ch2;  
+System.out.println("The ASCII value of " + ch1 + " is: " + asciivalue1);  
+System.out.println("The ASCII value of " + ch2 + " is: " + asciivalue2);  
+}  
+}  
+=========================================================================
+7.Program to read two integer and print product of them
+
+import java.util.Scanner;
+
+public class Demo {
+
+    public static void main(String[] args) {
+
+        /* This reads the input provided by user
+         * using keyboard
+         */
+        Scanner scan = new Scanner(System.in);
+        System.out.print("Enter first number: ");
+
+        // This method reads the number provided using keyboard
+        int num1 = scan.nextInt();
+        
+        System.out.print("Enter second number: ");
+        int num2 = scan.nextInt();
+
+        // Closing Scanner after the use
+        scan.close();
+        
+        // Calculating product of two numbers
+        int product = num1*num2;
+        
+        // Displaying the multiplication result
+        System.out.println("Output: "+product);
+    }
+}
+=========================================================
+
+8.Read two integer or floating point numbers and display the multiplication
+
+import java.util.Scanner;
+
+public class Demo {
+
+    public static void main(String[] args) {
+
+        /* This reads the input provided by user
+         * using keyboard
+         */
+        Scanner scan = new Scanner(System.in);
+        System.out.print("Enter first number: ");
+
+        // This method reads the number provided using keyboard
+        double num1 = scan.nextDouble();
+        
+        System.out.print("Enter second number: ");
+        double num2 = scan.nextDouble();
+
+        // Closing Scanner after the use
+        scan.close();
+        
+        // Calculating product of two numbers
+        double product = num1*num2;
+        
+        // Displaying the multiplication result
+        System.out.println("Output: "+product);
+    }
+}
+=========================================================
+9.Program to check whether the input year is leap or not
+
+import java.util.Scanner;
+public class Demo {
+
+    public static void main(String[] args) {
+
+    	int year;
+    	Scanner scan = new Scanner(System.in);
+    	System.out.println("Enter any Year:");
+    	year = scan.nextInt();
+    	scan.close();
+        boolean isLeap = false;
+
+        if(year % 4 == 0)
+        {
+            if( year % 100 == 0)
+            {
+                if ( year % 400 == 0)
+                    isLeap = true;
+                else
+                    isLeap = false;
+            }
+            else
+                isLeap = true;
+        }
+        else {
+            isLeap = false;
+        }
+
+        if(isLeap==true)
+            System.out.println(year + " is a Leap Year.");
+        else
+            System.out.println(year + " is not a Leap Year.");
+    }
+}
+======================================================================
+10.Program to check Vowel or Consonant using Switch Case
+
+import java.util.Scanner;
+class JavaExample
+{
+   public static void main(String[ ] arg)
+   {
+	boolean isVowel=false;;
+	Scanner scanner=new Scanner(System.in);
+	System.out.println("Enter a character : ");
+	char ch=scanner.next().charAt(0); 
+	scanner.close();
+	switch(ch)
+	{
+	   case 'a' :
+	   case 'e' :
+    	   case 'i' :
+	   case 'o' :
+	   case 'u' :
+	   case 'A' :
+	   case 'E' :
+	   case 'I' :
+	   case 'O' :
+	   case 'U' : isVowel = true;
+	}
+	if(isVowel == true) {
+	   System.out.println(ch+" is a Vowel");
+	}
+	else {
+	   if((ch>='a'&&ch<='z')||(ch>='A'&&ch<='Z'))
+		System.out.println(ch+" is a Consonant");
+	   else
+		System.out.println("Input is not an alphabet");		
+        }
+   }
+}
+==================================================================
+11.Given two matrices A and B of same size, the task to add them in Java.
+// Java program for addition of two matrices
+ 
+import java.io.*;
+ 
+class GFG {
+ 
+    // Function to print Matrix
+    static void printMatrix(int M[][],
+                            int rowSize,
+                            int colSize)
+    {
+        for (int i = 0; i < rowSize; i++) {
+            for (int j = 0; j < colSize; j++)
+                System.out.print(M[i][j] + " ");
+ 
+            System.out.println();
+        }
+    }
+ 
+    // Function to add the two matrices
+    // and store in matrix C
+    static int[][] add(int A[][], int B[][],
+                       int size)
+    {
+        int i, j;
+        int C[][] = new int[size][size];
+ 
+        for (i = 0; i < size; i++)
+            for (j = 0; j < size; j++)
+                C[i][j] = A[i][j] + B[i][j];
+ 
+        return C;
+    }
+ 
+    // Driver code
+    public static void main(String[] args)
+    {
+        int size = 4;
+ 
+        int A[][] = { { 1, 1, 1, 1 },
+                      { 2, 2, 2, 2 },
+                      { 3, 3, 3, 3 },
+                      { 4, 4, 4, 4 } };
+        // Print the matrices A
+        System.out.println("\nMatrix A:");
+        printMatrix(A, size, size);
+ 
+        int B[][] = { { 1, 1, 1, 1 },
+                      { 2, 2, 2, 2 },
+                      { 3, 3, 3, 3 },
+                      { 4, 4, 4, 4 } };
+        // Print the matrices B
+        System.out.println("\nMatrix B:");
+        printMatrix(B, size, size);
+ 
+        // Add the two matrices
+        int C[][] = add(A, B, size);
+ 
+        // Print the result
+        System.out.println("\nResultant Matrix:");
+        printMatrix(C, size, size);
+    }
+}
+======================================================
+12.Java Program to Check if two Arrays are Equal or not
+
+import java.util.Arrays;
+  
+public class CheckArraysEqual {
+    public static void main(String[] args)
+    {
+        // Initializing the first array
+        int a[] = { 30, 25, 40 };
+  
+        // Initializing the second array
+        int b[] = { 30, 25, 40 };
+  
+        // store the result
+        // Arrays.equals(a, b) function is used to check
+        // whether two arrays are equal or not
+        boolean result = Arrays.equals(a, b);
+  
+        // condition to check whether the
+        // result is true or false
+        if (result == true) {
+            // Print the result
+            System.out.println("Two arrays are equal");
+        }
+        else {
+            // Print the result
+            System.out.println("Two arrays are not equal");
+        }
+    }
+}
+
+==================================================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

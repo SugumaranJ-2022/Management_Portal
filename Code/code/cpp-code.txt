@@ -1,0 +1,272 @@
+https://www.programiz.com/cpp-programming/examples
+
+
+1.Find Largest Number Using if Statement
+#include <iostream>
+using namespace std;
+
+int main() {    
+    float n1, n2, n3;
+
+    cout << "Enter three numbers: ";
+    cin >> n1 >> n2 >> n3;
+
+    if(n1 >= n2 && n1 >= n3)
+        cout << "Largest number: " << n1;
+
+    if(n2 >= n1 && n2 >= n3)
+        cout << "Largest number: " << n2;
+    
+    if(n3 >= n1 && n3 >= n2)
+        cout << "Largest number: " << n3;
+  
+    return 0;
+}
+==================================================
+2.Check if a number is even or odd.
+#include <iostream>
+using namespace std;
+int main() {
+int a ;
+cin>>a;
+if(a%2 == 0)  // if remainder is zero then even number
+    cout<<”even”;
+else       cout<<”odd”;
+return 0;
+}
+
+===========================================================
+3.Write a program to swap two numbers.
+#include <iostream>
+using namespace std;
+int main() {
+int a = 50;
+int b = 80;
+cout<<a<<" "<<b<<endl;
+int temp = a;
+a = b;
+b = temp;
+cout<<a<<" "<<b<<endl;
+return 0;
+}
+==================================================
+4.C++ Program to Calculate Sum of Natural Numbers
+#include <iostream>
+using namespace std;
+
+int main() {
+    int n, sum = 0;
+
+    cout << "Enter a positive integer: ";
+    cin >> n;
+
+    for (int i = 1; i <= n; ++i) {
+        sum += i;
+    }
+
+    cout << "Sum = " << sum;
+    return 0;
+}
+=====================================================
+5.C++ Program to Reverse an Integer
+#include <iostream>
+using namespace std;
+
+int main() {
+
+  int n, reversed_number = 0, remainder;
+
+  cout << "Enter an integer: ";
+  cin >> n;
+
+  while(n != 0) {
+    remainder = n % 10;
+    reversed_number = reversed_number * 10 + remainder;
+    n /= 10;
+  }
+
+  cout << "Reversed Number = " << reversed_number;
+
+  return 0;
+}
+=======================================================
+6.C++ Program to Make a Simple Calculator to Add, Subtract, Multiply or Divide Using switch...case
+
+# include <iostream>
+using namespace std;
+
+int main() {
+
+  char op;
+  float num1, num2;
+
+  cout << "Enter operator: +, -, *, /: ";
+  cin >> op;
+
+  cout << "Enter two operands: ";
+  cin >> num1 >> num2;
+
+  switch(op) {
+
+    case '+':
+      cout << num1 << " + " << num2 << " = " << num1 + num2;
+      break;
+
+    case '-':
+      cout << num1 << " - " << num2 << " = " << num1 - num2;
+      break;
+
+    case '*':
+      cout << num1 << " * " << num2 << " = " << num1 * num2;
+      break;
+
+    case '/':
+      cout << num1 << " / " << num2 << " = " << num1 / num2;
+      break;
+
+    default:
+      // If the operator is other than +, -, * or /, error message is shown
+      cout << "Error! operator is not correct";
+      break;
+  }
+
+  return 0;
+}
+============================================================
+7.C++ Program to Calculate Sum and Average of Numbers Using Arrays
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n, i;
+    float num[100], sum=0.0, average;
+
+    cout << "Enter the numbers of data: ";
+    cin >> n;
+
+    while (n > 100 || n <= 0)
+    {
+        cout << "Error! number should in range of (1 to 100)." << endl;
+        cout << "Enter the number again: ";
+        cin >> n;
+    }
+
+    for(i = 0; i < n; ++i)
+    {
+        cout << i + 1 << ". Enter number: ";
+        cin >> num[i];
+        sum += num[i];
+    }
+
+    average = sum / n;
+cout << "Sum = " << sum;
+    cout << "Average = " << average;
+
+    return 0;
+}
+================================================================
+8.Store Information in Structure and Display it
+#include <iostream>
+using namespace std;
+
+struct student
+{
+    char name[50];
+    int roll;
+    float marks;
+} s[10];
+
+int main()
+{
+    cout << "Enter information of students: " << endl;
+
+    // storing information
+    for(int i = 0; i < 10; ++i)
+    {
+        s[i].roll = i+1;
+        cout << "For roll number" << s[i].roll << "," << endl;
+
+        cout << "Enter name: ";
+        cin >> s[i].name;
+
+        cout << "Enter marks: ";
+        cin >> s[i].marks;
+
+        cout << endl;
+    }
+
+    cout << "Displaying Information: " << endl;
+
+    // Displaying information
+    for(int i = 0; i < 10; ++i)
+    {
+        cout << "\nRoll number: " << i+1 << endl;
+        cout << "Name: " << s[i].name << endl;
+        cout << "Marks: " << s[i].marks << endl;
+    }
+
+    return 0;
+}
+========================================================
+9.program to add two numbers using a function
+#include <iostream>
+
+using namespace std;
+
+// declaring a function
+int add(int a, int b) {
+    return (a + b);
+}
+
+int main() {
+
+    int sum;
+    
+    // calling the function and storing
+    // the returned value in sum
+    sum = add(100, 78);
+
+    cout << "100 + 78 = " << sum << endl;
+
+    return 0;
+}
+==============================================
+10.CPP Program to calculate Area, Volume using Objects and class
+#include <iostream>
+using namespace std;
+
+// create a class
+class Room {
+
+   public:
+    double length;
+    double breadth;
+    double height;
+
+    double calculateArea() {
+        return length * breadth;
+    }
+
+    double calculateVolume() {
+        return length * breadth * height;
+    }
+};
+
+int main() {
+
+    // create object of Room class
+    Room room1;
+
+    // assign values to data members
+    room1.length = 42.5;
+    room1.breadth = 30.8;
+    room1.height = 19.2;
+
+    // calculate and display the area and volume of the room
+    cout << "Area of Room =  " << room1.calculateArea() << endl;
+    cout << "Volume of Room =  " << room1.calculateVolume() << endl;
+
+    return 0;
+}
+====================================================
